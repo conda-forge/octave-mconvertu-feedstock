@@ -1,6 +1,6 @@
 context:
   name: mconvertu
-  version: "1.1.4"
+  version: "1.1.6"
 
 package:
   name: octave-${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/econcz/${{ name }}/releases/download/v${{ version }}/${{ name }}-${{ version }}.tar.gz
-  sha256: d037632e266596649b6ab866903bd93c697ca2b648452dbe9f0104a670263ca4
+  sha256: d4b91210355f05f8dbb3cb1c4df042f9ea32a0fc9e5f747634fcd074a61e1148
   target_directory: ${{ name }}
 
 build:
